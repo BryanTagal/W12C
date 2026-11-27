@@ -348,3 +348,16 @@ footer {
         flex: 1;
     }
 }
+
+/* Keep request feedback visible while scrolling */
+#status-message {
+    position: sticky;
+    top: 12px;
+    z-index: 100;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+
+.comments-container[hidden] {
+    display: none;
+}
